@@ -33,7 +33,9 @@ Assets management:
 
 ## Quick Start
 
-Please, see this screen-cast to understand better what is implemented and how to use it yourself:
+Please, watch this screen-cast to understand better what is implemented and how to use it yourself:
+
+<a href="https://ibb.co/G2H7Pqm"><img src="https://i.ibb.co/9TZnY7P/2021-01-07-big.jpg" alt="2021-01-07-big" border="0"></a>
 
 <img src="https://www.taran.space/dev/wivtech/2021-01-07-big.jpg" alt="M1 Demo - Video Walkthrough">
 
