@@ -33,4 +33,48 @@ Assets management:
 
 ## Quick Start
 
+Please, see this screen-cast to understand better what is implemented and how to use it yourself:
+
+[![M1 Demo - Video Walkthrough](https://www.taran.space/dev/wivtech/2021-01-07-big.png)](https://drive.google.com/file/d/1HCVrX1Ij8kcxcbzdw4cBie-NxV41pGOa/preview "M1 Demo - Video Walkthrough")
+
+### Step-by-step guide
+
+#### Prerequisites
+
+Let's prepare our environment. Install `make`, `docker` and `docker-compose`.
+
+##### MacOS
+
+Refer to this instruction about how to get `docker` with `docker-compose`:
+
+[Install Docker on macOS](https://docs.docker.com/docker-for-mac/install/)
+
+For using `Makefile`, install `make` with this command:
+```sh
+brew install make
+```
+
+##### Fedora
+
+Recent versions of Fedora have `podman` in default repositories, which is drop-in replacement of it.
+```sh
+dnf install -y podman make
+curl -o /usr/local/bin/podman-compose https://raw.githubusercontent.com/containers/podman-compose/devel/podman_compose.py
+chmod +x /usr/local/bin/podman-compose
+ln -s /usr/bin/podman-compose -s /usr/local/bin/docker-compose
+ln -s /usr/bin/podman -s /usr/local/bin/docker
+```
+
+#### Running the application
+
+Now, clone the application repo:
+```sh
+git clone https://github.com/wivtech/supply-chain
+cd supply-chain
+```
+
+Here, you can find `stack.yml` file which can be used with `docker-compose`, `docker stack` or `podman-compose`.
+You don't need to use it yourself, but you can tweak it in case you want to create custom set-up.
+All necessary operations are provided by `Makefile`.
+
 One limitation of current implementation is that in order to submit any transaction, a user has to sign-up as one of "well-known" accounts.
