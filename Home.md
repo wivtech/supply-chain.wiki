@@ -96,5 +96,19 @@ Open `localhost:3000` in your favourite browser :)
 #### Using the application
 
 One limitation of current implementation is that in order to submit any transaction, a user has to sign-up as one of "well-known" accounts.
-So, during sign-up procedure use one of those seed phrases to have some active balance in your new account:
+So, during sign-up procedure **use one of those seed phrases to have some active balance** in your new account:
 
+username: Alice\
+secret seed: bottom drive obey lake curtain smoke basket hold race lonely fit walk//Alice\
+account: 5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY
+
+username: Bob\
+secret seed: bottom drive obey lake curtain smoke basket hold race lonely fit walk//Bob\
+account: 5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty
+
+username: Admin\
+secret seed: bottom drive obey lake curtain smoke basket hold race lonely fit walk//Admin\
+account: 5Cqg641taJcn16MmReBn3uA8ENfY6ZgXKqwEaLACRXC9Z8Ne
+
+*Admin is the super user enabled to approve the new assets.*\
+An asset cannot be transferred when the approval is pending.
