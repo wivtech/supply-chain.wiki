@@ -35,7 +35,7 @@ Assets management:
 
 Please, see this screen-cast to understand better what is implemented and how to use it yourself:
 
-![M1 Demo - Video Walkthrough](https://www.taran.space/dev/wivtech/2021-01-07-big.png)
+![M1 Demo - Video Walkthrough](https://www.taran.space/dev/wivtech/2021-01-07-big.jpg)
 
 [![M1 Demo - Video Walkthrough](https://www.taran.space/dev/wivtech/2021-01-07-big.png)](https://drive.google.com/file/d/1HCVrX1Ij8kcxcbzdw4cBie-NxV41pGOa/preview "M1 Demo - Video Walkthrough")
 
