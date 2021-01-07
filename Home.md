@@ -35,15 +35,9 @@ Assets management:
 
 Please, watch this screen-cast to understand better what is implemented and how to use it yourself:
 
-taran.space
-<a href="https://ibb.co/G2H7Pqm"><img src="https://www.taran.space/dev/wivtech/2021-01-07-big.jpg" alt="2021-01-07-big" border="0"></a>
-
-img share
-<a href="https://ibb.co/G2H7Pqm"><img src="https://i.ibb.co/9TZnY7P/2021-01-07-big.jpg" alt="2021-01-07-big" border="0"></a>
-
-<img src="https://www.taran.space/dev/wivtech/2021-01-07-big.jpg" alt="M1 Demo - Video Walkthrough">
-
-[![M1 Demo - Video Walkthrough](https://www.taran.space/dev/wivtech/2021-01-07-big.png)](https://drive.google.com/file/d/1HCVrX1Ij8kcxcbzdw4cBie-NxV41pGOa/preview "M1 Demo - Video Walkthrough")
+<a href="https://drive.google.com/file/d/1HCVrX1Ij8kcxcbzdw4cBie-NxV41pGOa/preview">
+    <img src="https://i.postimg.cc/XYztj5hz/2021-01-07-medium.png" alt="M1 Demo - Video Walkthrough" border="0">
+</a>
 
 ### Step-by-step guide
 
@@ -85,4 +79,22 @@ Here, you can find `stack.yml` file which can be used with `docker-compose`, `do
 You don't need to use it yourself, but you can tweak it in case you want to create custom set-up.
 All necessary operations are provided by `Makefile`.
 
+First, initialize storage folders and pull Docker images:
+```sh
+make init
+```
+This automatically downloads the blockchain node, MySQL database and IPFS node.
+
+Then, run Docker containers with:
+```
+make start
+```
+After 5-10 seconds the web application will be ready.
+
+Open `localhost:3000` in your favourite browser :)
+
+#### Using the application
+
 One limitation of current implementation is that in order to submit any transaction, a user has to sign-up as one of "well-known" accounts.
+So, during sign-up procedure use one of those seed phrases to have some active balance in your new account:
+
