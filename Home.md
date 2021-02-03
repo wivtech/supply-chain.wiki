@@ -5,13 +5,16 @@ Welcome to the WiVTech Supply Chain wiki!
 This project is a blockchain-based supply chain application build with Substrate.
 The goal is to provide people with capability to track and trace unique assets: where they originated and what path they made.
 
-Our application consists of two parts: blockchain node (based on Substrate framework) and web application.
+Our application consists of two parts: blockchain node (based on Substrate framework) and web application.\
+We also have created experimental smart contract in `Ink!` language.
 
 ## Blockchain node
 
 This piece of Software can be used per se (with our or with alternative UI): by installing it in closed network or, potentially, by integrating it as "parachain" into Polkadot. Being based on Substrate, the Node component inherits all benefits of it, including possibility of fork-less upgrade. In case of becoming a parachain, the node will also gain all security benefits of Polkadot's "relay chain".
 
 Back-end application logic is implemented as a "pallet" and not as a smart-contract &mdash; pallets are better integrated with Substrate, statically compiled, have the lowest performance overhead and, in general, are more secure. Even given that there exist ERC-721 token implementations for Substrate, smart contracts seems to be a sub-optimal solution with complicated initialization, overflexibility and poor performance comparing to Substrate runtime modules a.k.a. pallets.
+
+**Update (Feb 3, 2021):** Now, we have experimental smart contract too. Scroll to the very end of this page to find steps for it.
 
 ## Web application
 
@@ -112,3 +115,33 @@ account: 5Cqg641taJcn16MmReBn3uA8ENfY6ZgXKqwEaLACRXC9Z8Ne
 
 *Admin is the super user enabled to approve the new assets.*\
 An asset cannot be transferred when the approval is pending.
+
+**Update (Feb 3, 2021):** If you want to try our experimental smart contract, then follow these steps:
+
+### Smart Contract experimentation
+
+1. Clone the smart contract repo and compile it:
+```
+git clone https://github.com/wivtech/supply-chain-ink
+cd supply-chain-ink
+cargo install cargo-contract --vers 0.8.0 --force --locked
+cargo +nightly contract build
+```
+After this, you'll find `wivsupplychain.wasm`, `metadata.json` and combined `wivsupplychain.contract` in `target` subfolder.
+
+2. Start Canvas node with Docker:
+```
+docker run -p 9944:9944 wivt/supply-chain:canvas
+```
+
+Open this User Interface in a browser (Chrome is preferred):\
+https://ipfs.io/ipns/dotapps.io/
+
+Switch to `Local Node` in the side panel under `Development` section.
+
+3. Click-through `Developer / Contracts / Upload WASM`.
+
+Deploy `wivsupplychain.contract` and you will have access to all the functions available.
+
+4. (Extra) You also may have success with this UI:\
+https://paritytech.github.io/canvas-ui/#/upload
